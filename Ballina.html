@@ -1,65 +1,84 @@
 <!DOCTYPE html>
 <html lang="sq">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Math Quiz</title>
-    <!--<link rel="stylesheet" href="MathQuiz.css"> -->
+    <link rel="stylesheet" href="ballina.css">
 </head>
 <body>
-    <header>
-    <h1>MathQuiz</h1>
-    <p>Testoni njohurite tuaja ne Matematike!</p>
-
-    <nav>
-        <a href="Ballina.html">Ballina</a>
-        <a href="Quiz.html">Kuizi</a>
-        <a href="Rezultatet.html">Rezultatet</a>
-        <a href="Formula.html">Formulat</a>
-    </nav>
-    </header>
-    <hr>
     <main>
-        <h2>Miresevini ne Math Quiz!</h2>
-
-        <p>
-            Pergjigjuni pyetjeve te meposhtme dhe testoni aftesite tuaja ne Matematike.
-        </p>
-        <section>
-        <h2>
-            Mesoni dhe testoni njohurite tuaja!
-        </h2>
-
-        <p>
-        MathQuiz ju ofron mundesine te praktikoni matematiken
-        permes pyetjeve dhe ushtrimeve te ndryshme.
-        </p>
-
-        <a href="quiz.html">
-        Fillo kuizin
-        </a>
-</section>    
-
-            <br>
-            <hr>
-            <br>
-
-        <section>
+        <header>
+            <img src="images/MathQuizIkone.png" 
+                alt="Logo MathQuiz" class="logo">
         
-        <h3>Udhezime:</h3>
-        <ul>
-        <li>Lexojeni me kujdes cdo pyetje.</li>
-        <li>Zgjidhni vetem nje pergjigje per cdo pyetje.</li>
-        <li>Perpiquni t'u pergjigjeni te gjitha pyetjeve.</li>
-        <li>Klikoni "Dergo pergjigjet" kur te keni mbarua</li>
-        </ul>
+            <nav>
+                <a href="Ballina.html" class="active">Ballina</a>
+                <a href="Regjistrimi.html">Regjistrohu</a>
+                <a href="Rezultatet.html">Rezultatet</a>
+                <a href="Formula.html">Formulat</a>
+            </nav>
+        </header>
+        <hr>
+        <h2 id="miresevini">Miresevini ne Math Quiz!</h2>
+        <p id="pergjigjuni">Pergjigjuni pyetjeve te meposhtme dhe testoni aftesite tuaja ne Matematike.</p>
+
+        <section>   
+            <h3>Udhezime:</h3>
+            <ul>
+                <li>Lexojeni me kujdes cdo pyetje.</li>
+                <li>Zgjidhni vetem nje pergjigje per cdo pyetje.</li>
+                <li>Perpiquni t'u pergjigjeni te gjitha pyetjeve.</li>
+                <li>Klikoni "Perfundo" kur te keni mbarua</li>
+            </ul>
         </section>
+        <hr>
+        <section>
+            <h2>Mesoni dhe testoni njohurite tuaja!</h2>
+            <p>MathQuiz ju ofron mundesine te praktikoni matematiken permes pyetjeve dhe ushtrimeve te ndryshme.</p>
+        </section>    
+        <section id="kartelat">
+            <h2>A e dini se?</h2>
+
+            <article class="kartela">
+                <h3>Numri zero</h3>
+                <p>Numri zero është një nga zbulimet më të rëndësishme në historinë e matematikës.</p>
+            </article>
+
+            <article class="kartela">
+                <h3>Numri Pi</h3>
+                <p>Numri Pi fillon me 3.14159 dhe ka pafund shifra pas presjes dhjetore.</p>
+            </article>
+
+            <article class="kartela">
+                <h3>Fibonacci</h3>
+                <p>Vargu Fibonacci fillon me 0 dhe 1, ku çdo numër është shuma e dy numrave paraprakë.</p>
+            </article>
+
+            <article class="kartela">
+                <h3>Simboli i barazimit</h3>
+                <p>Simboli = u përdor për herë të parë nga matematikani Robert Recorde në vitin 1557.</p>
+            </article>
+
+            <article class="kartela">
+                <h3>Shahu dhe matematika</h3>
+                <p>Nëse vendosim 1 kokërr orizi në katrorin e parë të shahut dhe e dyfishojmë në çdo katror, në fund marrim një numër jashtëzakonisht të madh kokrrash.</p>
+            </article>
+
+            <article class="kartela">
+                <h3>Numri 9</h3>
+                <p>Kur shumëzojmë 9 me cilindo numër nga 1 deri në 10, shuma e shifrave të rezultatit është gjithmonë 9 ose shumëfish i tij.</p>
+            </article>
+        </section>
+
+        <br>
+        <a href="Regjistrimi.html" id="regjistrimi">Regjistrohu</a>
+        <br>
+        <br>
+        <footer>
+            <p>&copy; 2026 MathQuiz. Të gjitha të drejtat e rezervuara.</p>
+            <p>Projekti është punuar nga Dafina Hamiti dhe Erza Latifi.</p>
+        </footer>
     </main>
-<br><br><hr><br>
-    <footer>
-    <p>&copy; 2026 MathQuiz. Të gjitha të drejtat e rezervuara.</p>
-    <p>Projekti është punuar nga Dafina Hamiti dhe Erza Latifi.</p>
-    </footer>
 </body>
 </html>
