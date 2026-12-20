@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-color: hsl(39, 25%, 84%);
+    color: #302719;
+    margin: 0;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a49885;
+    padding: 15px 25px;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+header img.logo {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+header a {
+    display: inline-block;
+    color: #302719;
+    text-decoration: none;
+    margin: 0;
+    padding: 8px 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+header a:hover {
+    background-color: #e5dccd;
+    color: #5b4026;
+    transform: translateY(-3px);
+}
+
+nav a.active {
+    background-color: #b8ab94;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+section {
+    max-width: 100%;
+    background-color: hsl(37, 17%, 91%);
+    border: 2px dashed brown;
+    border-radius: 8px;
+    padding: 20px;
+    width: 100%;
+    margin: 20px auto;
+}
+
+section h2 {
+    color: brown;
+}
+
+#rezultati {
+    background-color: #e9e0d2;
+    border: 1px solid brown;
+    border-radius: 8px;
+    padding: 15px;
+    font-weight: bold;
+}
+
+ul > li {
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    color: #120d01;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 5px;
+    }
+
+    main {
+        padding: 10px;
+        margin: 5px auto;
+    }
+
+    header {
+        flex-direction: column;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    header img.logo {
+        width: 200px;
+    }
+
+    header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    header a {
+        margin: 3px;
+        padding: 7px 9px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 17px;
+        margin: 15px 0;
+    }
+
+    #rezultati {
+        padding: 10px;
+    }
+
+    footer {
+        padding: 12px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-color: hsl(39, 25%, 84%);
+    color: #302719;
+    margin: 0;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a49885;
+    padding: 15px 25px;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+header img.logo {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+header a {
+    display: inline-block;
+    color: #302719;
+    text-decoration: none;
+    margin: 0;
+    padding: 8px 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+header a:hover {
+    background-color: #e5dccd;
+    color: #5b4026;
+    transform: translateY(-3px);
+}
+
+nav a.active {
+    background-color: #b8ab94;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 2px solid brown;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section h2 {
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.fushe {
+    margin-bottom: 15px;
+}
+
+form {
+    width: 100%;
+    max-width: 400px;
+}
+
+input, select, button {
+    font: inherit;
+}
+
+input, select {
+    width: 100%;
+    border: 2px solid black;
+    padding: 15px;
+    max-width: 400px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    background-color: #d2b591;
+    transition: background-color 0.8s linear;
+    color: black;
+    padding: 10px 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    margin: 10px auto;
+}
+
+button:hover {
+    background-color: brown;
+    color: white;
+    transform: scale(1.05);
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 2px solid #381c03;
+    outline-offset: 1px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 5px;
+    }
+
+    main {
+        padding: 10px;
+        margin: 5px auto;
+    }
+
+    header {
+        flex-direction: column;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    header img.logo {
+        width: 200px;
+    }
+
+    header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    header a {
+        margin: 3px;
+        padding: 7px 9px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 17px;
+        margin: 15px 0;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    input, select, button {
+        width: 100%;
+        max-width: 100%;
+    }
+}

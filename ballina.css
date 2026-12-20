@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-color: hsl(39, 25%, 84%);
+    color: #302719;
+    margin: 0;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a49885;
+    padding: 15px 25px;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+header img.logo {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+header a {
+    display: inline-block;
+    color: #302719;
+    text-decoration: none;
+    margin: 0;
+    padding: 8px 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+header a:hover {
+    background-color: #e5dccd;
+    color: #5b4026;
+    transform: translateY(-3px);
+}
+
+nav a.active {
+    background-color: #b8ab94;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+#miresevini {
+    max-width: 100%;
+    margin: 20px auto;
+    color: #302719;
+    text-align: center;
+    padding: 30px;
+    background-color: #b8aa96;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    font-size: 28px;
+}
+
+#miresevini::first-letter {
+    color: #684b2e;
+    font-size: 40px;
+}
+
+#pergjigjuni {
+    font-size: 19px;
+    color: #302719;
+    padding: 25px;
+    background-color: #e9dfd0;
+    border-left: 5px solid #8b765c;
+    border-radius: 8px;
+}
+
+section {
+    background-color: #b8aa96;
+    color: #302719;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+section:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+    transform: translateY(-2px);
+}
+
+ul > li {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: #302719;
+    margin-bottom: 10px;
+}
+
+#regjistrimi {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #765d40;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 21px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+#regjistrimi:hover {
+    background-color: #49351f;
+    transform: scale(1.05);
+}
+
+footer {
+    color: #302719;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+    border-top: 2px solid #a49885;
+    font-size: 14px;
+}
+
+#kartelat {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+#kartelat h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.kartela {
+    background-color: #e9dfd0;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #a49885;
+    text-align: center;
+    margin: 0;
+}
+
+.kartela h3 {
+    color: #684b2e;
+}
+
+.kartela p {
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 5px;
+    }
+
+    main {
+        padding: 10px;
+        margin: 5px auto;
+    }
+        
+    header {
+        flex-direction: column;
+        padding: 12px;
+        gap: 10px;
+    }
+    
+    header img.logo {
+        width: 200px;
+    }
+
+    header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    header a {
+        margin: 3px;
+        padding: 7px 9px;
+        font-size: 14px;
+    }
+
+    #miresevini {
+        padding: 18px;
+        font-size: 22px;
+    }
+
+    #miresevini::first-letter {
+        font-size: 30px;
+    }
+
+    #pergjigjuni {
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    section {
+        padding: 17px;
+        margin: 15px 0;
+    }
+
+    #regjistrimi {
+        font-size: 18px;
+        padding: 11px 20px;
+    }
+
+    footer {
+        font-size: 13px;
+        padding: 12px;
+    }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Quiz</title>
+    <link rel="stylesheet" href="regjistrimi.css">
+</head>
+<body>
+    <main>
+        <header>
+            <img src="images/MathQuizIkone.png" 
+                alt="Logo MathQuiz" class="logo">
+                
+            <nav>
+                <a href="Ballina.html">Ballina</a>
+                <a href="Regjistrimi.html" class="active">Regjistrohu</a>
+                <a href="Rezultatet.html">Rezultatet</a>
+                <a href="Formula.html">Formulat</a>
+            </nav>
+        </header>
+        <hr>
+        <section>
+            <h2>Regjistrimi</h2>
+            <form>
+            <div class="fushe">
+                <label for="emri">Emri:</label>
+                <input type="text" id="emri" name="emri" required>  
+            </div>
+            <div class="fushe">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="fushe">
+                <label for="mosha">Mosha:</label>
+                <input type="number" id="mosha" name="mosha" min="15" max="25" required>
+            </div>
+            <div class="fushe">
+                <label for="niveli">Niveli i veshtiresis:</label>
+                <select name="niveli" id="niveli" required>
+                    <option value=""></option>
+                    <option value="lehte">I lehte</option>
+                    <option value="mesatare">Mesatare</option>
+                    <option value="veshtire">I veshtire</option>
+                </select>
+            </div>            
+            <br>
+                <button type="submit">Fillo kuizin</button>
+            </form>
+
+            <p id="mesazhi-regjistrimit"></p>
+            <br>
+            
+            <a href="Ballina.html">Kthehu te ballina</a>
+        </section>
+    </main>
+    <script src="mathquiz.js" defer></script>
+</body>
+</html>
+    

@@ -1,21 +1,55 @@
 <!DOCTYPE html>
 <html lang="sq">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Math Quiz</title>
-   <!-- <link rel="stylesheet" href="MathQuiz.css"> -->
+    <link rel="stylesheet" href="rezultatet.css">
 </head>
 <body>
-    <header>
-    <h1>MathQuiz</h1>
-
-    <nav>
-        <a href="Ballina.html">Ballina</a>
-        <a href="Quiz.html">Kuizi</a>
-        <a href="Rezultatet.html">Rezultatet</a>
-        <a href="Formula.html">Formulat</a>
-    </nav>
-</header>
+    <main>
+        <header>
+            <img src="images/MathQuizIkone.png" 
+                alt="Logo MathQuiz" class="logo">
+                
+            <nav>
+                <a href="Ballina.html">Ballina</a>
+                <a href="Regjistrimi.html">Regjistrohu</a>
+                <a href="Rezultatet.html" class="active">Rezultatet</a>
+                <a href="Formula.html">Formulat</a>
+            </nav>
+        </header>
+        <section>
+            <h2>Rezultati yt</h2>
+            <p>Ketu mund te shikosh rezultatin qe ke arritur pas perfundimit te kuizit.</p>
+            <div id="rezultati">
+                <p>Ende nuk ka rezultat. Perfundo kuizin per te pare piket e tua!</p>
+            </div>
+        </section>
+        <section>
+            <h2>Sistemi i vleresimit</h2>
+            <ul>
+                <li>Cdo pergjigje e sakte vlen 10 pike.</li>
+                <li>Pergjigjja e gabuar vlen 0 pike.</li>
+                <li>Rezultati maksimal eshte 100 pike.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Vleresimi</h2>
+            <ul>
+                <li>0–30 pike: Vazhdo te ushtrosh!</li>
+                <li>40–60 pike: Mire, por mund te permiresohesh!</li>
+                <li>70–80 pike: Shume mire!</li>
+                <li>90–100 pike: Shkelqyeshem!</li>
+            </ul>
+        </section>
+        <br>
+        <hr>
+        <footer>
+            <p>&copy; 2026 MathQuiz. Të gjitha të drejtat e rezervuara.</p>
+            <p>Projekti është punuar nga Dafina Hamiti dhe Erza Latifi.</p>
+        </footer>
+    </main>    
+    <script src="mathquiz.js" defer></script>
 </body>
+</html>

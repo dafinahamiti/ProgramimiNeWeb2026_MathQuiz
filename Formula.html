@@ -5,17 +5,116 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Math Quiz</title>
-    <!--<link rel="stylesheet" href="MathQuiz.css"> -->
+    <link rel="stylesheet" href="formula.css">
 </head>
 <body>
-    <header>
-    <h1>MathQuiz</h1>
-
-    <nav>
-        <a href="Ballina.html">Ballina</a>
-        <a href="Quiz.html">Kuizi</a>
-        <a href="Rezultatet.html">Rezultatet</a>
-        <a href="Formula.html">Formulat</a>
-    </nav>
-</header>
+    <main>
+        <header>
+            <img src="images/MathQuizIkone.png" 
+                alt="Logo MathQuiz" class="logo">
+                
+            <nav>
+                <a href="Ballina.html">Ballina</a>
+                <a href="Regjistrimi.html">Regjistrohu</a>
+                <a href="Rezultatet.html">Rezultatet</a>
+                <a href="Formula.html" class="active">Formulat</a>
+            </nav>
+        </header>
+        <h2>Formulat matematikore</h2>
+        <p>
+            Ne kete faqe mund te gjeni disa nga formulat kryesore
+            matematikore qe mund t'ju ndihmojne gjate zgjidhjes se kuizit.
+        </p>
+        <section>
+            <h2>1. Algjebra</h2>
+            <ul>
+                <li>(a + b)² = a² + 2ab + b²</li>
+                <li>(a - b)² = a² - 2ab + b²</li>
+                <li>a² - b² = (a - b)(a + b)</li>
+                <li>ax + b = c → x = (c - b) / a</li>
+            </ul>
+            <img src="images/Algjebra.png"
+            width="320" height="180"
+            alt="algjerba">
+        </section>
+        <section>
+            <h2>2. Gjeometria</h2>
+            <ul>
+                <li>Syprina e katrorit: A = a²</li>
+                <li>Perimetri i katrorit: P = 4a</li>
+                <li>Syprina e drejtkendeshit: A = a × b</li>
+                <li>Perimetri i drejtkendeshit: P = 2(a + b)</li>
+                <li>Syprina e trekendeshit: A = (b × h) / 2</li>
+                <li>Teorema e Pitagores: c² = a² + b²</li>
+                <li>Syprina e rrethit: A = πr²</li>
+                <li>Perimetri i rrethit: P = 2πr</li>
+            </ul>
+             <img src="images/Gjeometria.png"
+            width="320" height="180"
+            alt="gjeometria">
+            <br>
+        </section>
+        <section>
+            <h2>3. Perqindjet</h2>
+            <ul>
+                <li>Perqindja = (Pjesa / Teresia) × 100</li>
+                <li>Vlera e perqindjes = (Perqindja × Numri) / 100</li>
+                <li>Cmimi pas zbritjes = Cmimi fillestar - Zbritja</li>
+            </ul>
+            <img src="images/Perqindja.png"
+            width="320" height="180"
+            alt="perqindja">
+            <br>
+        </section>
+        <section>
+            <h2>4. Analiza matematike</h2>
+            <ul>
+                <li>Derivati i xⁿ: (xⁿ)' = nxⁿ⁻¹</li>
+                <li>Derivati i konstantes: (c)' = 0</li>
+                <li>Integrali i xⁿ: ∫xⁿ dx = xⁿ⁺¹ / (n+1) + C, n ≠ -1</li>
+                <li>Integrali i konstantes: ∫c dx = cx + C</li>
+            </ul>
+            <img src="images/AnalizaMatematike.png"
+            width="320" height="180"
+            alt="analiza matematike">
+            <br>
+        </section>
+        <section>
+            <h2>5. Ekuacionet</h2>
+            <ul>
+                 <li>Ekuacioni linear: ax + b = 0</li>
+                <li>Zgjidhja e ekuacionit linear: x = -b / a</li>
+                <li>Ekuacioni kuadratik: ax² + bx + c = 0</li>
+                <li>Diskriminanta: D = b² - 4ac</li>
+                <li>Zgjidhjet: x₁,₂ = (-b ± √D) / 2a</li>
+                <li>Shuma e zgjidhjeve: x₁ + x₂ = -b / a</li>
+                <li>Prodhimi i zgjidhjeve: x₁ · x₂ = c / a</li>
+            </ul>
+            <img src="images/Ekuacionet.png"
+            width="320" height="180"
+            alt="ekuacionet">
+            <br>
+        </section>
+        <section>
+            <h2>6. Funksionet</h2>
+            <ul>
+                <li>Funksioni linear: f(x) = ax + b</li>
+                <li>Funksioni kuadratik: f(x) = ax² + bx + c</li>
+                <li>Funksioni i fuqisë së dytë: f(x) = x²</li>
+                <li>Funksioni rrënjor: f(x) = √x</li>
+                <li>Funksioni reciprok: f(x) = 1/x</li>
+                <li>Funksioni i vlerës absolute: f(x) = |x|</li>
+            </ul>
+            <img src="images/Funksionet.png"
+            width="320" height="180"
+            alt="funksionet">
+            <br>
+        </section>
+    <footer>
+        <p>&copy; 2026 MathQuiz. Të gjitha të drejtat e rezervuara.</p>
+        <p>Projekti është punuar nga Dafina Hamiti dhe Erza Latifi.</p>
+    </footer>
+    </main>
+    <script src="mathquiz.js" defer></script>
 </body>
+</html>
