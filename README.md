@@ -27,9 +27,9 @@
 |---|---|---|
 | Dafina Hamiti | Kontribut ne realizimin e HTML, CSS dhe JavaScript | Pune e perbashket |
 | Erza Latifi | Kontribut ne realizimin e HTML, CSS dhe JavaScript | Pune e perbashket |
-| Te dyja | Planifikimi, integrimi, testimi dhe permiresimi i projektit | SHA: 00a4c568c71163aea2f3b787194f642bf1e20b35 |
+| Te dyja | Planifikimi, integrimi, testimi dhe permiresimi i projektit | SHA: d72f09ec7cd808edd160756bebb49ef88fff828c |
 
-Link-u i commit-it te fundit: https://github.com/dafinahamiti/ProgramimiNeWeb2026_MathQuiz/commit/00a4c568c71163aea2f3b787194f642bf1e20b35 
+Link-u i commit-it te fundit: https://github.com/dafinahamiti/ProgramimiNeWeb2026_MathQuiz/commit/d72f09ec7cd808edd160756bebb49ef88fff828c 
 
 Commit-et jane publikuar permes nje llogarie te vetme ne GitHub, por puna eshte realizuar ne bashkepunim nga te dyja anetaret.
 
